@@ -15,8 +15,8 @@ const loveNotes = [
   "que el destino nunca nos separe, TOGETHER FOREVER"
 ];
 
-// Video: está en public/0210.mp4
-const videoUrl = "/0210.mp4";
+// Video: enlace de Google Drive
+const videoUrl = "https://drive.google.com/file/d/1Bgd7PdAw40WrI2ECLXrFV91WM80jbRoY/view?usp=sharing";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
