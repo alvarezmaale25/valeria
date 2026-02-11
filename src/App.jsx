@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 const galleryImages = [
   "/images/foto1.png",
@@ -184,6 +185,7 @@ function App() {
           Hecha con paciencia, cariño y un poquito de código.
         </footer>
       </div>
+      <SpeedInsights />
     </div>
   );
 }
